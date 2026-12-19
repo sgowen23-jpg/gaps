@@ -1,0 +1,31 @@
+{
+  "id": "/gaps/bnb/",
+  "name": "GAPS",
+  "short_name": "GAPS",
+  "description": "Beiersdorf buy / not buy history",
+  "start_url": "/gaps/bnb/",
+  "scope": "/gaps/bnb/",
+  "display": "standalone",
+  "background_color": "#0E4A5C",
+  "theme_color": "#0E4A5C",
+  "icons": [
+    {
+      "src": "/gaps/bnb/gaps-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/gaps/bnb/gaps-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/gaps/bnb/gaps-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
